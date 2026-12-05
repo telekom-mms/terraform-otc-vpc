@@ -9,4 +9,4 @@ on:
 
 jobs:
   call-codespell:
-    uses: telekom-mms/.github/.github/workflows/codespell.yml@main
+    uses: telekom-mms/.github/.github/workflows/codespell.yml@13cc259c05f3b54201b8c16136f8fdb181a0e135 # main
